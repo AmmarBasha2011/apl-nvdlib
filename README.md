@@ -24,7 +24,7 @@ pip install nvdlib
 
 ## الكلمات اللي بتضيفها
 
-**16 عنصراً عربياً** (الدوال: 16، الثوابت: 0).
+**14 عنصراً عربياً** (الدوال: 14، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -42,5 +42,3 @@ pip install nvdlib
 | `نفدليب_كلاسيس_CVE_هيستوري` | `nvdlib.classes.CVEHistory` | دالة |
 | `نفدليب_كلاسيس_ساورك` | `nvdlib.classes.Source` | دالة |
 | `نفدليب_كلاسيس_طابق_نص` | `nvdlib.classes.MatchString` | دالة |
-| `نفدليب_هيستوري_سيرتش_CVE_هيستوري` | `nvdlib.history.searchCVEHistory` | دالة |
-| `نفدليب_هيستوري_سيرتش_CVE_هيستوري_V2` | `nvdlib.history.searchCVEHistory_V2` | دالة |
