@@ -23,14 +23,12 @@ NVDLIB_FUNCS = {
     "نفدليب_كلاسيس_CVE_هيستوري": "nvdlib.classes.CVEHistory",
     "نفدليب_كلاسيس_ساورك": "nvdlib.classes.Source",
     "نفدليب_كلاسيس_طابق_نص": "nvdlib.classes.MatchString",
-    "نفدليب_هيستوري_سيرتش_CVE_هيستوري": "nvdlib.history.searchCVEHistory",
-    "نفدليب_هيستوري_سيرتش_CVE_هيستوري_V2": "nvdlib.history.searchCVEHistory_V2",
 }
 
 NVDLIB_CONSTS = {
 }
 
-IMPORT_MODULES = ['nvdlib', 'nvdlib.classes', 'nvdlib.cpe', 'nvdlib.cve', 'nvdlib.history', 'nvdlib.source']
+IMPORT_MODULES = ["nvdlib", "nvdlib.classes", "nvdlib.cpe", "nvdlib.cve", "nvdlib.source"]
 IMPORT_CHECK = r"(?<![\w.])(?:nvdlib)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
