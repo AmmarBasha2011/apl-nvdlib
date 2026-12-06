@@ -1,0 +1,22 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "نفدليب_هيستوري_سيرتش_CVE_هيستوري",
+   "path": "nvdlib.history.searchCVEHistory"
+  },
+  {
+   "name": "نفدليب_هيستوري_سيرتش_CVE_هيستوري_V2",
+   "path": "nvdlib.history.searchCVEHistory_V2"
+  }
+ ],
+ "words_after": 14,
+ "funcs": 14,
+ "consts": 0,
+ "import_modules": [
+  "nvdlib",
+  "nvdlib.classes",
+  "nvdlib.cpe",
+  "nvdlib.cve",
+  "nvdlib.source"
+ ]
+}
