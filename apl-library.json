@@ -3,7 +3,7 @@
  "package": "nvdlib",
  "version": "1.0.0",
  "title": "مكتبة nvdlib للغة APL",
- "description": "مكتبة nvdlib للغة APL. كلمات عربية للغة APL تلف حزمة nvdlib.",
+ "description": "استعلام قاعدة الثغرات الوطنية بأسماء عربية: البحث عن CVE وCPE.",
  "entry": "nvdlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
